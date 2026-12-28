@@ -1,0 +1,15 @@
+.DS_Store
+.idea/
+.vscode/
+
+**/.env
+**/.env.local
+!**/.env.example
+
+.venv/
+**/__pycache__/
+*.py[cod]
+*.log
+
+node_modules/
+frontend/dist/
