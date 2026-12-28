@@ -32,7 +32,7 @@ class DatabaseSettings(EnvSettings):
     @computed_field
     @property
     def url(self) -> str:
-        # 自动拼接URL路径
+        # 自动拼接URL路径 postgresql
         return PostgresDsn.build(
             scheme="postgresql+asyncpg",
             host=self.host,
