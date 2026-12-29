@@ -34,6 +34,9 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+from app.modules.product.router import router as product_router
+app.include_router(product_router)
+
 
 #测试接口
 
