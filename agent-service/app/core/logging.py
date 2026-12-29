@@ -70,3 +70,4 @@ def get_logger(name: str) -> structlog.stdlib.BoundLogger:
 def _log_level(level: str) -> int:
     """将字符串日志级别转换为 logging 常量。"""
     return getattr(logging, level.strip().upper(), logging.INFO)
+
